@@ -11,6 +11,9 @@ permissions:
 jobs:
   apk:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: tether-app
     steps:
       - uses: actions/checkout@v4
 
@@ -37,7 +40,7 @@ jobs:
         run: npx cap sync android
 
       - name: Build debug APK
-        working-directory: android
+        working-directory: tether-app/android
         run: |
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
@@ -48,12 +51,12 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: TETHER-apk
-          path: TETHER.apk
+          path: tether-app/TETHER.apk
 
       - name: Publish to Releases
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
           name: TETHER build ${{ github.run_number }}
-          files: TETHER.apk
+          files: tether-app/TETHER.apk
           make_latest: true
