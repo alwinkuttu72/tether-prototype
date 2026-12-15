@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#F2F1EC">
+<title>TETHER</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage"></div>
+  <nav id="tabs" aria-label="Field app">
+    <b class="ind"></b>
+    <button data-act="tab" data-tab="trip">Trip</button>
+    <button data-act="tab" data-tab="map">Map</button>
+    <button data-act="tab" data-tab="me">Me</button>
+  </nav>
+  <div id="run"></div>
+  <div id="scrim" data-act="close-sheet"></div>
+  <div id="sheet"></div>
+  <div id="toast" role="status"></div>
+</div>
+<script src="mapdata.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

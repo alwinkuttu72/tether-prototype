@@ -1,0 +1,15 @@
+{
+  "name": "tether-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TETHER prototype: Field app and Basecamp for solo treks",
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/haptics": "^6.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.2.0"
+  }
+}

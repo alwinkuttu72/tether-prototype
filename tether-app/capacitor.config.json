@@ -1,0 +1,8 @@
+{
+  "appId": "com.alwin.tether",
+  "appName": "TETHER",
+  "webDir": "www",
+  "backgroundColor": "#F2F1EC",
+  "server": { "androidScheme": "https" },
+  "android": { "backgroundColor": "#F2F1EC" }
+}
